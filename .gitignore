@@ -372,3 +372,9 @@ vs2019/_int/
 vs2015/_out/
 vs2017/_out/
 vs2019/_out/
+vs2022/_int/
+vs2026/_int/
+vs2022/_out/
+vs2026/_out/
+vs2022/_gen_proto_cpp/
+vs2026/_gen_proto_cpp/
